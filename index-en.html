@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVS Dental Care - Puliangudi</title>
+  <style>...</style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="AVS Dental Logo" class="logo">
+    <div>
+      <h1>AVS Dental Care</h1>
+      <p>Puliangudi | Call: 04636-211112</p>
+    </div>
+    <button onclick="toggleLanguage()">EN / TA</button>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#appointment">Appointment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Your Smile, Our Responsibility</h1>
+    <p>Advanced dental care in the heart of Puliangudi</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At AVS Dental Care, we are committed to delivering high-quality dental services with advanced technology. We believe in painless treatment and compassionate care for every patient.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>General Dental Care</li>
+      <li>Root Canal Treatment</li>
+      <li>Cosmetic Dentistry</li>
+      <li>Braces & Orthodontics</li>
+      <li>Extractions & Surgery</li>
+      <li>Teeth Whitening</li>
+      <li>Full Pediatric Dentistry</li>
+    </ul>
+  </section>
+
+  <section id="appointment" class="appointment">
+    <h2>Book an Appointment</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="date" required>
+      <textarea placeholder="Your Concern / Message"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> AVS Dental Care, Puliangudi</p>
+    <p><strong>Phone:</strong> 04636-211112</p>
+    <p><strong>Email:</strong> contact@avsdental.com (temporary)</p>
+    <p><strong>Clinic Timings:</strong> Mon - Sat: 10:00 AM - 1:00 PM & 5:00 PM - 8:30 PM | Sunday: Closed</p>
+    <iframe src="https://www.google.com/maps?q=Puliangudi&output=embed"></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 AVS Dental Care, Puliangudi. All rights reserved.</p>
+  </footer>
+
+  <button class="theme-toggle" onclick="toggleTheme()">Toggle Dark/Light</button>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const currentTheme = html.getAttribute('data-theme');
+      html.setAttribute('data-theme', currentTheme === 'dark' ? 'light' : 'dark');
+    }
+
+    function toggleLanguage() {
+      const currentLang = document.documentElement.getAttribute('lang');
+      window.location.href = currentLang === 'ta' ? 'index-en.html' : 'index-ta.html';
+    }
+
+    document.documentElement.setAttribute('data-theme', 'light');
+  </script>
+</body>
+</html>
